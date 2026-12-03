@@ -38,5 +38,5 @@ jobs:
             {
               "artifactId": "bonita-connector-rest",
               "version": "${{ env.VERSION }}",
-              "bonitaMinVersion": "9.0.0"
+              "bonitaMinVersion": "12.0.0"
             }
